@@ -1,39 +1,6 @@
 This is a basic guide on how to complete every TFW Bingo Item.
 
-## Colectibles
-
-**Salt Pigment Set:** You can find the 1st pigment at Song's Edge right behind the coloring lake. The 2nd one north of the Stone Yield bandit camp and the 3rd one right in the camp.
-
-**Crystal Pigment Set:** The first crystal pigment is located in the center of the frostfigures. You can find the 2nd one at the northern wall of the frostfigures and the 3rd in the north east above the bandit camp.
-
-**Oxide Pigment Set:** The 1st oxide pigment is at the lake right between Song's Edge and Longnotch. The 2nd is at the south west lake and the 3rd one at the parkour section of Shaman's Path. 
-
-**All Pigments:** The pigments are rare collectables scattered all over the Frozen Wilds. You can collect them and exchange them for reward boxes by talking to Sekuli at Song's Edge. 
-The lost box also contains the painted weapon coil which has a lot of shock damage. You can also buy a map of all pigments at a bluegleam merchant.
-
-**Animal Figurines:** The animal figurines are six collectables which can be traded with Enjuk who is located in a ruin house at the right side of greycatch. The reward boxes
-also contain the Hidebound weapon coil which has a lot of damage. 
-
-**TFW Unique Coils/Weaves:**
-
-## Activities 
-
-**Control Towers:** The control towers are  nine machines created by Hephaestus which are located all over the Frozen Wilds. Around those towers are daemonic machines which get
-healed by the tower. In order to destroy them you need to wait for the core to overheat and then shoot it. A 2nd way would be overriding them which also creats a shockwave which
-can stun nearby machienes.
-
-**Stone Yield Bandit Camp:** The Stone Yield Bandit camp is located in the east part of the Frozen Wilds. The special thing about this bandit camp is that you have to fight against the 
-bandit leader at the end. As a reward you get the forgefire weapon which is in the lootbox you get for completing the quest.
-
-**Frostfigures Tallneck:** The frostfigures tallneck is the only tallneck in the Frozen Wilds. It is located in the southern part of the map right above Song's Edge. The special 
-thing about the frostfigures tallneck is that you have to find three lost machine parts in order to reactivate the tallneck. The parts were eaten by two scrappers and a glinthawk
-which are in close radius to the tallneck.
-
-**Snowchants Hunting Grounds Set:** The Snowchants Hunting Ground is the only but really special hunting ground in the Frozen Wilds. It's not a part of the carja huntig lodge but is 
-instead a challenge where Aloy can prove herself against other Banuk. There are three trials and the last one can only be paticipated by a chieftain which means you have to
-complete "For the Werak" to unlock this trial.
-
-## Main Quest
+## Main Quest Line
 
 **Non-Quest Bluegleam:** All over the Frozen Wilds you can find non-quest bluegleam in old scrapper corpses. In order to buy all the Frozen Wilds items you need more bluegleam 
 than you get in the quests. You can also buy a map at a bluegleam merchant to see exactly where all the bluegleam locations are.
@@ -92,6 +59,39 @@ ammo.
 
 **Out of the Forge:** Out of the Forge is unlocked after you finish the quest "The Forge of Winter". You need to kill five fireclaws which are located all over the Frozen Wilds. When 
 you are done killing all of them you can go to Song's Edge and talk Naltuk which finishes of the quest and gets you the pristine coil which contains a lot of damage and handling.
+
+## Colectibles
+
+**Salt Pigment Set:** You can find the 1st pigment at Song's Edge right behind the coloring lake. The 2nd one north of the Stone Yield bandit camp and the 3rd one right in the camp.
+
+**Crystal Pigment Set:** The first crystal pigment is located in the center of the frostfigures. You can find the 2nd one at the northern wall of the frostfigures and the 3rd in the north east above the bandit camp.
+
+**Oxide Pigment Set:** The 1st oxide pigment is at the lake right between Song's Edge and Longnotch. The 2nd is at the south west lake and the 3rd one at the parkour section of Shaman's Path. 
+
+**All Pigments:** The pigments are rare collectables scattered all over the Frozen Wilds. You can collect them and exchange them for reward boxes by talking to Sekuli at Song's Edge. 
+The lost box also contains the painted weapon coil which has a lot of shock damage. You can also buy a map of all pigments at a bluegleam merchant.
+
+**Animal Figurines:** The animal figurines are six collectables which can be traded with Enjuk who is located in a ruin house at the right side of greycatch. The reward boxes
+also contain the Hidebound weapon coil which has a lot of damage. 
+
+**TFW Unique Coils/Weaves:**
+
+## Activities 
+
+**Control Towers:** The control towers are  nine machines created by Hephaestus which are located all over the Frozen Wilds. Around those towers are daemonic machines which get
+healed by the tower. In order to destroy them you need to wait for the core to overheat and then shoot it. A 2nd way would be overriding them which also creats a shockwave which
+can stun nearby machienes.
+
+**Stone Yield Bandit Camp:** The Stone Yield Bandit camp is located in the east part of the Frozen Wilds. The special thing about this bandit camp is that you have to fight against the 
+bandit leader at the end. As a reward you get the forgefire weapon which is in the lootbox you get for completing the quest.
+
+**Frostfigures Tallneck:** The frostfigures tallneck is the only tallneck in the Frozen Wilds. It is located in the southern part of the map right above Song's Edge. The special 
+thing about the frostfigures tallneck is that you have to find three lost machine parts in order to reactivate the tallneck. The parts were eaten by two scrappers and a glinthawk
+which are in close radius to the tallneck.
+
+**Snowchants Hunting Grounds Set:** The Snowchants Hunting Ground is the only but really special hunting ground in the Frozen Wilds. It's not a part of the carja huntig lodge but is 
+instead a challenge where Aloy can prove herself against other Banuk. There are three trials and the last one can only be paticipated by a chieftain which means you have to
+complete "For the Werak" to unlock this trial.
 
 ## Bulegleam
 
