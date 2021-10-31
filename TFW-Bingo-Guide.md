@@ -3,8 +3,11 @@ healed by the tower. In order to destroy them you need to wait for the core to o
 can stun nearby machienes.
 
 **Salt Pigment Set:** You can find the 1st pigment at Song's Edge right behind the coloring lake. The 2nd one north of the Stone Yield bandit camp and the 3rd one right in the camp.
+
 **Crystal Pigment Set:** The first crystal pigment is located in the center of the frostfigures. You can find the 2nd one at the northern wall of the frostfigures and the 3rd in the north east above the bandit camp.
+
 **Oxide Pigment Set:** The 1st oxide pigment is at the lake right between Song's Edge and Longnotch. The 2nd is at the south west lake and the 3rd one at the parkour section of Shaman's Path. 
+
 **All Pigments:** The pigments are rare collectables scattered all over the Frozen Wilds. You can collect them and exchange them for reward boxes by talking to Sekuli at Song's Edge. 
 The lost box also contains the painted weapon coil which has a lot of shock damage. You can also buy a map of all pigments at a bluegleam merchant.
 
