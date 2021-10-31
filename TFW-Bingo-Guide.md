@@ -14,6 +14,8 @@ The lost box also contains the painted weapon coil which has a lot of shock dama
 **Animal Figurines:** The animal figurines are six collectables which can be traded with Enjuk who is located in a ruin house at the right side of greycatch. The reward boxes
 also contain the Hidebound weapon coil which has a lot of damage. 
 
+**TFW Unique Coils/Weaves**
+
 ## Activities 
 
 **Control Towers:** The control towers are  nine machines created by Hephaestus which are located all over the Frozen Wilds. Around those towers are daemonic machines which get
