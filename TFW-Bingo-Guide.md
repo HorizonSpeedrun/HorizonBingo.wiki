@@ -2,9 +2,6 @@ This is a basic guide on how to complete every TFW Bingo Item.
 
 ## Main Quest Line
 
-**Non-Quest Bluegleam:** All over the Frozen Wilds you can find non-quest bluegleam in old scrapper corpses. In order to buy all the Frozen Wilds items you need more bluegleam 
-than you get in the quests. You can also buy a map at a bluegleam merchant to see exactly where all the bluegleam locations are.
-
 **The Shaman's Path:** The Shaman's Path is the first quest you unlock after talking to Burgrend in Song's Edge. After you destroyed the first contol tower and talked to Naltuk Aloy 
 is going to the Shaman's Path where she finds out a lot about the Banuk, the blue light and that she has to become the chieftain in order to go to thunders drum. As a reward 
 for the quest you get the Stormslinger weapon from Ourea.
