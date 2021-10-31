@@ -93,7 +93,7 @@ also contain the Hidebound weapon coil which has a lot of damage.
 
 **TFW Unique Coils/Weaves:**
 
-## Bulegleam
+## Bluegleam
 
 **Bluegleam:** All over the Frozen Wilds you can find bluegleam in old scrapper corpses. You Also get Bluegleam from completing quest in the Frozen Wilds. In order to buy all the Frozen Wilds items you need more bluegleam than you get in the quests. 
 
