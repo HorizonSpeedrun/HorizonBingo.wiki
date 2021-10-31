@@ -1,6 +1,4 @@
-**Control Towers:** The control towers are  nine machines created by Hephaestus which are located all over the Frozen Wilds. Around those towers are daemonic machines which get
-healed by the tower. In order to destroy them you need to wait for the core to overheat and then shoot it. A 2nd way would be overriding them which also creats a shockwave which
-can stun nearby machienes.
+This is a basic guide on how to complete every TFW Bingo Item.
 
 ## Colectibles
 
@@ -13,10 +11,14 @@ can stun nearby machienes.
 **All Pigments:** The pigments are rare collectables scattered all over the Frozen Wilds. You can collect them and exchange them for reward boxes by talking to Sekuli at Song's Edge. 
 The lost box also contains the painted weapon coil which has a lot of shock damage. You can also buy a map of all pigments at a bluegleam merchant.
 
-Animal Figurines: The animal figurines are six collectables which can be traded with Enjuk who is located in a ruin house at the right side of greycatch. The reward boxes
+**Animal Figurines:** The animal figurines are six collectables which can be traded with Enjuk who is located in a ruin house at the right side of greycatch. The reward boxes
 also contain the Hidebound weapon coil which has a lot of damage. 
 
 ## Activities 
+
+**Control Towers:** The control towers are  nine machines created by Hephaestus which are located all over the Frozen Wilds. Around those towers are daemonic machines which get
+healed by the tower. In order to destroy them you need to wait for the core to overheat and then shoot it. A 2nd way would be overriding them which also creats a shockwave which
+can stun nearby machienes.
 
 **Stone Yield Bandit Camp:** The Stone Yield Bandit camp is located in the east part of the Frozen Wilds. The special thing about this bandit camp is that you have to fight against the 
 bandit leader at the end. As a reward you get the forgefire weapon which is in the lootbox you get for completing the quest.
@@ -25,12 +27,14 @@ bandit leader at the end. As a reward you get the forgefire weapon which is in t
 thing about the frostfigures tallneck is that you have to find three lost machine parts in order to reactivate the tallneck. The parts were eaten by two scrappers and a glinthawk
 which are in close radius to the tallneck.
 
-**Non-Quest Bluegleam:** All over the Frozen Wilds you can find non-quest bluegleam in old scrapper corpses. In order to buy all the Frozen Wilds items you need more bluegleam 
-than you get in the quests. You can also buy a map at a bluegleam merchant to see exactly where all the bluegleam locations are.
-
 **Snowchants Hunting Grounds Set:** The Snowchants Hunting Ground is the only but really special hunting ground in the Frozen Wilds. It's not a part of the carja huntig lodge but is 
 instead a challenge where Aloy can prove herself against other Banuk. There are three trials and the last one can only be paticipated by a chieftain which means you have to
 complete "For the Werak" to unlock this trial.
+
+## Main Quest
+
+**Non-Quest Bluegleam:** All over the Frozen Wilds you can find non-quest bluegleam in old scrapper corpses. In order to buy all the Frozen Wilds items you need more bluegleam 
+than you get in the quests. You can also buy a map at a bluegleam merchant to see exactly where all the bluegleam locations are.
 
 **The Shaman's Path:** The Shaman's Path is the first quest you unlock after talking to Burgrend in Song's Edge. After you destroyed the first contol tower and talked to Naltuk Aloy 
 is going to the Shaman's Path where she finds out a lot about the Banuk, the blue light and that she has to become the chieftain in order to go to thunders drum. As a reward 
@@ -45,6 +49,8 @@ Snowchants Hunting Ground, clear Stone Yield Bandit Camp and get one pigment set
 **The Forge Of Winter:** The Forge of Winter is the last quest of the main story of the Frozen Wilds. After Firebreak you get access to the cauldron EPSILON where Aloy has to 
 defeat the corrupted Hephaestus AI and kill a daemonic Fireclaw at the end. Ourea sacrificed herself for CYAN and the Banuk and the main story of the Frozen Wilds ends at Ourea's
 Retreat with a conversation with CYAN and Aratak. After this quest you also unlock the errand "Out of the forge".
+
+## Side Quests
 
 **Waterlogged:** Waterlogged is one of the first sidequests you can unlock in Song's Edge by talking to Laulai. The quest leads you to a flooded dam which is called "Greycatch". 
 When you enter the ruin you meet the clumsy Glidun who was searching for an ancient looking glass but flooded the whole ruins by mistake. After you close two sluice gates and
@@ -65,6 +71,8 @@ challenge which is right next to the Snowchants Hunting Ground.
 **Frontier Justice:** Frontier Justice is a sidequest you can unlock after finishing the main story of the Frozen Wilds. After that you can meet Inatut and two Banuk who wrongly accuse
 him of crimes. After Aloy finds out about the real murderers she proves Inatut's innocence and saves him from dying in the cold.  
 
+## Errands 
+
 **A Secret Shared:** A Secret Shared is an errand which can be unlocked right at the beginning at Song's Edge by talking to a Banuk Shaman. He wants Aloy to head
 all the way to the top of the map to find a rare part of an airplane. After a short challenge, a stalker fight and getting the part you can finish the quest right where it
 started and get a spear upgrade. Your spear is then able to equip two coils in order to deal more damage.
@@ -83,6 +91,10 @@ ammo.
 **Out of the Forge:** Out of the Forge is unlocked after you finish the quest "The Forge of Winter". You need to kill five fireclaws which are located all over the Frozen Wilds. When 
 you are done killing all of them you can go to Song's Edge and talk Naltuk which finishes of the quest and gets you the pristine coil which contains a lot of damage and handling.
 
+## Bulegleam
+
+**Bluegleam:** All over the Frozen Wilds you can find bluegleam in old scrapper corpses. You Also get Bluegleam from completing quest in the Frozen Wilds. In order to buy all the Frozen Wilds items you need more bluegleam than you get in the quests. 
+
 **Purchase the Banuk Ice Hunter Master Outfit:** This outfit can be bought from a bluegleam merchant for 14 bluegleam 
 
 **Purchase the Carja Blazon Master Outfit:** This outfit can be bought from a bluegleam merchant for 16 bluegleam
@@ -94,6 +106,8 @@ you are done killing all of them you can go to Song's Edge and talk Naltuk which
 **Purchase the Banuk Powershot Bow:**  This weapon can be bought from a bluegleam merchant for 14 bluegleam
 
 **Purchase the Bunuk Striker Bow:**  This weapon can be bought from a bluegleam merchant for 16 bluegleam
+
+## Machines
 
 **Kill 5 Frostclaws:** Kill any 5 Frostclaws
 
